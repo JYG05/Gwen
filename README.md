@@ -2,7 +2,7 @@
   <img src="./images/gwen.webp" alt="Gwen 从站立到摸头微笑，翻书后合书摇铃" width="224" height="224">
   <h1>Gwen · GPT龙娘桌宠</h1>
   <p><b>Gwendolyn Pallas Tiffany</b> · Windows x64 · v0.1.3.6</p>
-  <p>你工作时，她在一旁翻书。Codex 完成任务时，她会合上书，抬头摇响金铃。</p>
+  <p>Gwen 是一位温柔睿智的 GPT龙娘，喜欢陪你读书，也爱抱着尾巴小憩。<br>一有好消息，她就会开心地摇响金铃。</p>
   <p>
     <a href="https://github.com/JYG05/Gwen/releases/download/v0.1.3.6/Gwen-v0.1.3.6-windows-x64.zip"><b>下载 Windows 版 ZIP</b></a>
     &nbsp; · &nbsp; <a href="https://github.com/JYG05/Gwen/releases/tag/v0.1.3.6">版本说明与校验值</a>
