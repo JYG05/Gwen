@@ -1,6 +1,6 @@
 <div align="center">
   <img src="./images/gwen.webp" alt="Gwen 从站立到摸头微笑，翻书后合书摇铃" width="224" height="224">
-  <h1>Gwen · 白龙娘桌宠</h1>
+  <h1>Gwen · GPT龙娘桌宠</h1>
   <p><b>Gwendolyn Pallas Tiffany</b> · Windows x64 · v0.1.3.6</p>
   <p>你工作时，她在一旁翻书。Codex 完成任务时，她会合上书，抬头摇响金铃。</p>
   <p>

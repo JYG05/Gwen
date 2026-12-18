@@ -1,6 +1,6 @@
 # Gwen 使用指南
 
-Gwendolyn Pallas Tiffany，昵称 Gwen。她是一只住在 Windows 桌面上的白龙娘，会在你工作时读书，在任务完成时摇铃提醒你。
+Gwendolyn Pallas Tiffany，昵称 Gwen。她是一只住在 Windows 桌面上的GPT龙娘，会在你工作时读书，在任务完成时摇铃提醒你。
 
 ## 下载与启动
 
