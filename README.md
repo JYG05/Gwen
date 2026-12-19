@@ -76,8 +76,14 @@ Gwen 会根据自己在屏幕上的位置换手。她在屏幕左半边时，光
 
 点击上方图片可放大，预览使用示例数据。[下载 20 秒光幕演示视频](https://github.com/JYG05/Gwen/releases/download/v0.1.3.6/Gwen-Star-Dial.mp4)
 
+## 从源码构建
+
+[浏览桌面版源码](https://github.com/JYG05/Gwen/tree/main/src) · [下载 main 分支源码](https://github.com/JYG05/Gwen/archive/refs/heads/main.zip) · [构建与测试指南](./BUILD.md)
+
+Gwen 使用 C++17 和 Windows 原生 API。首次编译会从已发布的 v0.1.3.6 下载包中读取运行资源，也可以指定本地 ZIP 离线构建。独立原画和美术工程未公开。
+
 ## 下载与数据说明
 
-- 请在 [Releases](https://github.com/JYG05/Gwen/releases/latest) 中选 `Gwen-v0.1.3.6-windows-x64.zip`。GitHub 自动生成的源码压缩包不含桌宠程序。本仓库提供成品和使用说明，源码与美术工程未公开。
+- 请在 [Releases](https://github.com/JYG05/Gwen/releases/latest) 中选 `Gwen-v0.1.3.6-windows-x64.zip`。GitHub 自动生成的源码压缩包不含桌宠程序。
 - Gwen 会在本机查询 Codex 额度、任务状态与未读回执。任务索引更新延迟时，会从本机会话记录中补查任务事件。个人对话和额度不会写入 Gwen 设置。
 - [安装、更新、隐私与常见问题](./GUIDE.md) · [反馈问题](https://github.com/JYG05/Gwen/issues/new)
