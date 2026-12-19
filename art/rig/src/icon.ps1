@@ -1,0 +1,25 @@
+Add-Type -AssemblyName System.Drawing
+$img=[Drawing.Bitmap]::new((Resolve-Path 'assets/Standing-soft.png').Path)
+$out=[Drawing.Bitmap]::new(128,128)
+# Keep PNG density metadata independent of desktop scaling.
+$out.SetResolution(96,96)
+$g=[Drawing.Graphics]::FromImage($out)
+$g.SmoothingMode=[Drawing.Drawing2D.SmoothingMode]::AntiAlias
+$g.InterpolationMode=[Drawing.Drawing2D.InterpolationMode]::HighQualityBicubic
+$g.FillEllipse([Drawing.Brushes]::MediumPurple,0,0,128,128)
+$clip=[Drawing.Drawing2D.GraphicsPath]::new()
+$clip.AddEllipse(0,0,128,128)
+$g.SetClip($clip)
+$g.DrawImage($img,[Drawing.Rectangle]::new(-14,-4,156,156),188,16,440,440,[Drawing.GraphicsUnit]::Pixel)
+$g.Dispose()
+$mem=[IO.MemoryStream]::new()
+$out.Save($mem,[Drawing.Imaging.ImageFormat]::Png)
+$file=[IO.BinaryWriter]::new([IO.File]::Create((Join-Path $PWD 'src/dragon.ico')))
+$file.Write([byte[]]@(0,0,1,0,1,0,128,128,0,0,1,0,32,0))
+$file.Write([int]$mem.Length)
+$file.Write([int]22)
+$file.Write($mem.ToArray())
+$file.Dispose()
+$mem.Dispose()
+$img.Dispose()
+$out.Dispose()

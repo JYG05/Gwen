@@ -1,0 +1,6 @@
+# Keep the art project portable between Git for Windows and ZIP checkouts.
+art/** text=auto eol=lf
+art/**/*.moc3 binary
+art/**/*.wd binary
+art/**/*.ico binary
+art/**/*.png binary

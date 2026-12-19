@@ -1,0 +1,259 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "Dragon.moc3",
+    "Textures": [
+      "Dragon.png",
+      "Celebration.png",
+      "Stellar.png"
+    ],
+    "DisplayInfo": "Dragon.cdi3.json",
+    "Motions": {
+      "CloseBook": [
+        {
+          "File": "CloseBook.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "LowerBook": [
+        {
+          "File": "LowerBook.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "LookUp": [
+        {
+          "File": "LookUp.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "FoldBook": [
+        {
+          "File": "FoldBook.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "RaiseBell": [
+        {
+          "File": "RaiseBell.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "Ring": [
+        {
+          "File": "Ring.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "LowerBell": [
+        {
+          "File": "LowerBell.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "ResumeReading": [
+        {
+          "File": "ResumeReading.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "CompleteContinue": [
+        {
+          "File": "CompleteContinue.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "LowerToStand": [
+        {
+          "File": "LowerToStand.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "CompleteLast": [
+        {
+          "File": "CompleteLast.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "StandAfterCancel": [
+        {
+          "File": "StandAfterCancel.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "CancelLast": [
+        {
+          "File": "CancelLast.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "Idle": [
+        {
+          "File": "Idle.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "Sleep": [
+        {
+          "File": "Sleep.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "Read": [
+        {
+          "File": "Read.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "Flight": [
+        {
+          "File": "Flight.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "SitToRead": [
+        {
+          "File": "SitToRead.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "HugTail": [
+        {
+          "File": "HugTail.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "Pat": [
+        {
+          "File": "Pat.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "PatReading": [
+        {
+          "File": "PatReading.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "PatSleeping": [
+        {
+          "File": "PatSleeping.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "SummonLeft": [
+        {
+          "File": "SummonLeft.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "HoverLeft": [
+        {
+          "File": "HoverLeft.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "SolLeft": [
+        {
+          "File": "SolLeft.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "LunaLeft": [
+        {
+          "File": "LunaLeft.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "AstraLeft": [
+        {
+          "File": "AstraLeft.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "RecallLeft": [
+        {
+          "File": "RecallLeft.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "SummonRight": [
+        {
+          "File": "SummonRight.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "HoverRight": [
+        {
+          "File": "HoverRight.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "SolRight": [
+        {
+          "File": "SolRight.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "LunaRight": [
+        {
+          "File": "LunaRight.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "AstraRight": [
+        {
+          "File": "AstraRight.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "RecallRight": [
+        {
+          "File": "RecallRight.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ]
+    }
+  },
+  "Groups": [],
+  "HitAreas": [
+    {
+      "Id": "ArtMeshInstrument",
+      "Name": "Instrument"
+    }
+  ]
+}

@@ -40,12 +40,20 @@ try {
         [void][IO.Directory]::CreateDirectory((Join-Path $PWD.Path $dir))
     }
 
-    & ./tools/prepare-resources.ps1 -ResourceZip $ResourceZip
-    gcc -c src/pet/assets.s -o check/model.o
+    $asmFlags = @()
+    $iconFlags = @()
+    if ($ResourceZip) {
+        & ./tools/prepare-resources.ps1 -ResourceZip $ResourceZip
+        $asmFlags = @('-Wa,--defsym,GWEN_RELEASE_ART=1')
+        $iconFlags = @('--preprocessor-arg=-DGWEN_RELEASE_ART')
+    } else {
+        Write-Host 'Using the artwork in art/model and art/runtime.'
+    }
+    gcc @asmFlags -c src/pet/assets.s -o check/model.o
     Confirm-BuildStep 'Standing artwork'
-    gcc -c src/sky.s -o check/sky.o
+    gcc @asmFlags -c src/sky.s -o check/sky.o
     Confirm-BuildStep 'Spell artwork'
-    windres --preprocessor "gcc" --preprocessor-arg=-E --preprocessor-arg=-xc -i src/pet/app.rc -o check/icon.o -O coff
+    windres @iconFlags --preprocessor "gcc" --preprocessor-arg=-E --preprocessor-arg=-xc -i src/pet/app.rc -o check/icon.o -O coff
     Confirm-BuildStep 'Windows resources'
     $art = @('check/model.o', 'check/sky.o')
     $resources = $art + @('check/icon.o')

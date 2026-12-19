@@ -1,0 +1,388 @@
+{
+  "Version": 3,
+  "Parameters": [
+    {
+      "Id": "ParamShowStand",
+      "GroupId": "",
+      "Name": "站立"
+    },
+    {
+      "Id": "ParamShowRead",
+      "GroupId": "",
+      "Name": "阅读"
+    },
+    {
+      "Id": "ParamShowSleep",
+      "GroupId": "",
+      "Name": "抱尾睡觉"
+    },
+    {
+      "Id": "ParamShowHappy",
+      "GroupId": "",
+      "Name": "摸头"
+    },
+    {
+      "Id": "ParamShowBookClosed",
+      "GroupId": "",
+      "Name": "合书"
+    },
+    {
+      "Id": "ParamShowHeadUp",
+      "GroupId": "",
+      "Name": "抬头"
+    },
+    {
+      "Id": "ParamShowChime",
+      "GroupId": "",
+      "Name": "摇铃"
+    },
+    {
+      "Id": "ParamBreath",
+      "GroupId": "",
+      "Name": "呼吸"
+    },
+    {
+      "Id": "ParamAhoge",
+      "GroupId": "",
+      "Name": "呆毛"
+    },
+    {
+      "Id": "ParamWing",
+      "GroupId": "",
+      "Name": "双翼"
+    },
+    {
+      "Id": "ParamTail",
+      "GroupId": "",
+      "Name": "尾巴"
+    },
+    {
+      "Id": "ParamBlink",
+      "GroupId": "",
+      "Name": "眨眼"
+    },
+    {
+      "Id": "ParamPage",
+      "GroupId": "",
+      "Name": "翻页"
+    },
+    {
+      "Id": "ParamSway",
+      "GroupId": "",
+      "Name": "身体轻晃"
+    },
+    {
+      "Id": "ParamCover",
+      "GroupId": "",
+      "Name": "合书幅度"
+    },
+    {
+      "Id": "ParamLower",
+      "GroupId": "",
+      "Name": "放下书本"
+    },
+    {
+      "Id": "ParamWrist",
+      "GroupId": "",
+      "Name": "握铃摆动"
+    },
+    {
+      "Id": "ParamBell",
+      "GroupId": "",
+      "Name": "铃摆"
+    },
+    {
+      "Id": "ParamClapper",
+      "GroupId": "",
+      "Name": "铃舌"
+    },
+    {
+      "Id": "ParamFoot",
+      "GroupId": "",
+      "Name": "抬脚摆动"
+    },
+    {
+      "Id": "ParamReach",
+      "GroupId": "",
+      "Name": "举铃收放"
+    },
+    {
+      "Id": "ParamHand",
+      "GroupId": "",
+      "Name": "托举方向"
+    },
+    {
+      "Id": "ParamSummon",
+      "GroupId": "",
+      "Name": "抬手"
+    },
+    {
+      "Id": "ParamOrbSize",
+      "GroupId": "",
+      "Name": "法器升降"
+    },
+    {
+      "Id": "ParamOrbit",
+      "GroupId": "",
+      "Name": "星环顺时针旋转"
+    },
+    {
+      "Id": "ParamFloatY",
+      "GroupId": "",
+      "Name": "悬浮"
+    },
+    {
+      "Id": "ParamGlint",
+      "GroupId": "",
+      "Name": "掌心星光"
+    },
+    {
+      "Id": "ParamStandX",
+      "GroupId": "",
+      "Name": "站立 · 水平位移"
+    },
+    {
+      "Id": "ParamStandY",
+      "GroupId": "",
+      "Name": "站立 · 垂直位移"
+    },
+    {
+      "Id": "ParamStandRoll",
+      "GroupId": "",
+      "Name": "站立 · 倾斜"
+    },
+    {
+      "Id": "ParamReadX",
+      "GroupId": "",
+      "Name": "阅读 · 水平位移"
+    },
+    {
+      "Id": "ParamReadY",
+      "GroupId": "",
+      "Name": "阅读 · 垂直位移"
+    },
+    {
+      "Id": "ParamReadRoll",
+      "GroupId": "",
+      "Name": "阅读 · 倾斜"
+    },
+    {
+      "Id": "ParamSleepX",
+      "GroupId": "",
+      "Name": "抱尾睡觉 · 水平位移"
+    },
+    {
+      "Id": "ParamSleepY",
+      "GroupId": "",
+      "Name": "抱尾睡觉 · 垂直位移"
+    },
+    {
+      "Id": "ParamSleepRoll",
+      "GroupId": "",
+      "Name": "抱尾睡觉 · 倾斜"
+    },
+    {
+      "Id": "ParamHappyX",
+      "GroupId": "",
+      "Name": "摸头 · 水平位移"
+    },
+    {
+      "Id": "ParamHappyY",
+      "GroupId": "",
+      "Name": "摸头 · 垂直位移"
+    },
+    {
+      "Id": "ParamHappyRoll",
+      "GroupId": "",
+      "Name": "摸头 · 倾斜"
+    },
+    {
+      "Id": "ParamBookClosedX",
+      "GroupId": "",
+      "Name": "合书 · 水平位移"
+    },
+    {
+      "Id": "ParamBookClosedY",
+      "GroupId": "",
+      "Name": "合书 · 垂直位移"
+    },
+    {
+      "Id": "ParamBookClosedRoll",
+      "GroupId": "",
+      "Name": "合书 · 倾斜"
+    },
+    {
+      "Id": "ParamHeadUpX",
+      "GroupId": "",
+      "Name": "抬头 · 水平位移"
+    },
+    {
+      "Id": "ParamHeadUpY",
+      "GroupId": "",
+      "Name": "抬头 · 垂直位移"
+    },
+    {
+      "Id": "ParamHeadUpRoll",
+      "GroupId": "",
+      "Name": "抬头 · 倾斜"
+    },
+    {
+      "Id": "ParamChimeX",
+      "GroupId": "",
+      "Name": "摇铃 · 水平位移"
+    },
+    {
+      "Id": "ParamChimeY",
+      "GroupId": "",
+      "Name": "摇铃 · 垂直位移"
+    },
+    {
+      "Id": "ParamChimeRoll",
+      "GroupId": "",
+      "Name": "摇铃 · 倾斜"
+    }
+  ],
+  "ParameterGroups": [],
+  "Parts": [
+    {
+      "Id": "PartWingL",
+      "Name": "WingL"
+    },
+    {
+      "Id": "PartWingR",
+      "Name": "WingR"
+    },
+    {
+      "Id": "PartTail",
+      "Name": "Tail"
+    },
+    {
+      "Id": "PartStand",
+      "Name": "Stand"
+    },
+    {
+      "Id": "PartSkin",
+      "Name": "Skin"
+    },
+    {
+      "Id": "PartPupilL",
+      "Name": "PupilL"
+    },
+    {
+      "Id": "PartLashesL",
+      "Name": "LashesL"
+    },
+    {
+      "Id": "PartPupilR",
+      "Name": "PupilR"
+    },
+    {
+      "Id": "PartLashesR",
+      "Name": "LashesR"
+    },
+    {
+      "Id": "PartRead",
+      "Name": "Read"
+    },
+    {
+      "Id": "PartPage",
+      "Name": "Page"
+    },
+    {
+      "Id": "PartSleep",
+      "Name": "Sleep"
+    },
+    {
+      "Id": "PartPatWingL",
+      "Name": "PatWingL"
+    },
+    {
+      "Id": "PartPatWingR",
+      "Name": "PatWingR"
+    },
+    {
+      "Id": "PartPatTail",
+      "Name": "PatTail"
+    },
+    {
+      "Id": "PartHappy",
+      "Name": "Happy"
+    },
+    {
+      "Id": "PartBookClosed",
+      "Name": "BookClosed"
+    },
+    {
+      "Id": "PartHeadUp",
+      "Name": "HeadUp"
+    },
+    {
+      "Id": "PartChimeWingL",
+      "Name": "ChimeWingL"
+    },
+    {
+      "Id": "PartChimeWingR",
+      "Name": "ChimeWingR"
+    },
+    {
+      "Id": "PartChimeTail",
+      "Name": "ChimeTail"
+    },
+    {
+      "Id": "PartChime",
+      "Name": "Chime"
+    },
+    {
+      "Id": "PartKickingFoot",
+      "Name": "KickingFoot"
+    },
+    {
+      "Id": "PartSkirtLip",
+      "Name": "SkirtLip"
+    },
+    {
+      "Id": "PartBell",
+      "Name": "Bell"
+    },
+    {
+      "Id": "PartClapper",
+      "Name": "Clapper"
+    },
+    {
+      "Id": "PartLiningL",
+      "Name": "LiningL"
+    },
+    {
+      "Id": "PartLiningR",
+      "Name": "LiningR"
+    },
+    {
+      "Id": "PartMantleL",
+      "Name": "MantleL"
+    },
+    {
+      "Id": "PartMantleR",
+      "Name": "MantleR"
+    },
+    {
+      "Id": "PartPalmGlow",
+      "Name": "PalmGlow"
+    },
+    {
+      "Id": "PartGlimmer0",
+      "Name": "Glimmer0"
+    },
+    {
+      "Id": "PartGlimmer1",
+      "Name": "Glimmer1"
+    },
+    {
+      "Id": "PartGlimmer2",
+      "Name": "Glimmer2"
+    },
+    {
+      "Id": "PartInstrument",
+      "Name": "Instrument"
+    }
+  ]
+}

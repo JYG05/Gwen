@@ -7,6 +7,7 @@
     <a href="https://github.com/JYG05/Gwen/releases/download/v0.1.3.6/Gwen-v0.1.3.6-windows-x64.zip"><b>下载 Windows 版 ZIP</b></a>
     &nbsp; · &nbsp; <a href="https://github.com/JYG05/Gwen/releases/tag/v0.1.3.6">版本说明与校验值</a>
     &nbsp; · &nbsp; <a href="./GUIDE.md">使用指南</a>
+    &nbsp; · &nbsp; <a href="./art/README.md">美术工程</a>
   </p>
 </div>
 
@@ -76,11 +77,17 @@ Gwen 会根据自己在屏幕上的位置换手。她在屏幕左半边时，光
 
 点击上方图片可放大，预览使用示例数据。[下载 20 秒光幕演示视频](https://github.com/JYG05/Gwen/releases/download/v0.1.3.6/Gwen-Star-Dial.mp4)
 
+## 美术工程
+
+[角色原画与三视图](./art/README.md) · [74 张抬手原画](./art/lift/frames/) · [模型与动作](./art/model/) · [星海珠分层 SVG](./art/instrument/layers/A4-Greek-ink-layers.svg) · [光幕矢量图](./art/dials/)
+
+工程保留了从袖口曲线、五指轨迹到左右手动画的绘制过程。[美术工程指南](./art/README.md)中可以预览关键帧，按需重新生成素材。
+
 ## 从源码构建
 
-[浏览桌面版源码](https://github.com/JYG05/Gwen/tree/main/src) · [下载 main 分支源码](https://github.com/JYG05/Gwen/archive/refs/heads/main.zip) · [构建与测试指南](./BUILD.md)
+[浏览桌面版源码](https://github.com/JYG05/Gwen/tree/main/src) · [下载源码与美术工程](https://github.com/JYG05/Gwen/archive/refs/heads/main.zip) · [构建与测试指南](./BUILD.md)
 
-Gwen 使用 C++17 和 Windows 原生 API。首次编译会从已发布的 v0.1.3.6 下载包中读取运行资源，也可以指定本地 ZIP 离线构建。独立原画和美术工程未公开。
+Gwen 使用 C++17 和 Windows 原生 API。源码包包含模型、贴图和动画资源，安装好编译工具后即可离线构建。
 
 ## 下载与数据说明
 

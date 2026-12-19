@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1360" height="928" viewBox="-40 -12 680 464">
+<defs>
+  <linearGradient id="sv-pearl" x1="0" y1="0" x2=".8" y2="1">
+    <stop stop-color="#fff"/><stop offset=".18" stop-color="#c5afff"/><stop offset=".4" stop-color="#f8f6ff"/>
+    <stop offset=".65" stop-color="#b39aee"/><stop offset=".84" stop-color="#eae4ff"/><stop offset="1" stop-color="#af9dd9"/>
+  </linearGradient>
+  <linearGradient id="sv-gild" x1="0" x2=".9" y1="0" y2="1">
+    <stop stop-color="#ffe4a3"/><stop offset=".18" stop-color="#fff7d9"/><stop offset=".42" stop-color="#d49650"/>
+    <stop offset=".66" stop-color="#ffe7ad"/><stop offset=".85" stop-color="#fffae8"/><stop offset="1" stop-color="#d99c67"/>
+  </linearGradient>
+  <linearGradient id="sv-transition" x1="0" x2="1" y1="0" y2=".1">
+    <stop stop-color="#ffd59c"/><stop offset=".24" stop-color="#f8e1c4"/><stop offset=".53" stop-color="#fffaff"/>
+    <stop offset=".72" stop-color="#d7cbff"/><stop offset="1" stop-color="#bcadfb"/>
+  </linearGradient>
+  <radialGradient id="sv-corona">
+    <stop stop-color="#fff"/><stop offset=".09" stop-color="#ffedfc" stop-opacity=".83"/><stop offset=".24" stop-color="#d9b6ff" stop-opacity=".6"/>
+    <stop offset=".48" stop-color="#b892ff" stop-opacity=".23"/><stop offset="1" stop-color="#9272ff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="sv-warmshine"><stop stop-color="#fff9e9"/><stop offset=".22" stop-color="#ffdf98" stop-opacity=".68"/><stop offset="1" stop-color="#ffab61" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sv-coolshine"><stop stop-color="#fafaff"/><stop offset=".23" stop-color="#dfdaff" stop-opacity=".62"/><stop offset="1" stop-color="#aca3ff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sv-bed"><stop stop-color="#d3b6ff" stop-opacity=".28"/><stop offset=".62" stop-color="#bc9fff" stop-opacity=".07"/><stop offset="1" stop-color="#9777ef" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sv-black"><stop stop-color="#0b0425" stop-opacity=".65"/><stop offset="1" stop-color="#0b0425" stop-opacity="0"/></radialGradient>
+  <linearGradient id="sv-bloom" x1="0" x2="1" y1=".36" y2=".5">
+    <stop stop-color="#fff7ff" stop-opacity=".93"/><stop offset=".1" stop-color="#e5c7ff" stop-opacity=".6"/>
+    <stop offset=".34" stop-color="#c3a0ff" stop-opacity=".22"/><stop offset=".77" stop-color="#9c8bff" stop-opacity=".054"/>
+    <stop offset="1" stop-color="#ae94ff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="sv-fiber" x1=".03" y1="0" x2=".98" y2="0">
+    <stop stop-color="#fff"/><stop offset=".23" stop-color="#f7dbff"/><stop offset=".58" stop-color="#c5a6ff" stop-opacity=".65"/>
+    <stop offset="1" stop-color="#afa3ff" stop-opacity="0"/>
+  </linearGradient>
+  <g id="sv-cross">
+    <path d="M0 -12C.85 -2.35 2 -1.05 8 0C2 1.05 .85 2.35 0 12C-.85 2.35 -2 1.05 -8 0C-2 -1.05 -.85 -2.35 0 -12Z" fill="currentColor"/>
+  </g>
+  <g id="sv-light">
+    <circle r="21" fill="url(#sv-corona)"/>
+    <use xlink:href="#sv-cross" color="#fff9ff"/>
+    <path d="M-19 0H19" stroke="#fffaff" stroke-width=".85" opacity=".8"/>
+  </g>
+  <g id="sv-star">
+    <path d="M0 -22L3 -5L11 -11L5 -3L19 0L5 3L11 11L3 5L0 22L-3 5L-11 11L-5 3L-19 0L-5 -3L-11 -11L-3 -5Z" fill="currentColor"/>
+    <path d="M0 -10L2.7 0L0 10L-2.7 0Z" fill="#ffffff"/>
+  </g>
+  <g id="sv-jewel">
+    <path d="M0 -23L13 0L0 23L-13 0Z" fill="#35204d" stroke="url(#sv-pearl)" stroke-width="1.8"/>
+    <path d="M0 -18L9.5 0L0 18L-9.5 0Z" fill="#a16bf9"/>
+    <path d="M0 -18L0 -3L-9.5 0Z" fill="#f3eaff"/>
+    <path d="M0 -18L9.5 0L0 -3Z" fill="#d2b3ff"/>
+    <path d="M0 18L9.5 0L0 -3Z" fill="#633bb8"/>
+    <path d="M0 18L0 -3L4.1 0Z" fill="#bea2ff"/>
+    <path d="M-9.5 0L0 -3L9.5 0L0 -1.15Z" fill="#fff"/>
+  </g>
+  <g id="sv-sun">
+    <g fill="currentColor">
+      <path id="sv-sray" d="M0 -34L3.8 -16L0 -18L-3.8 -16Z M9.5 -23L8.6 -14L5 -16Z M-9.5 -23L-8.6 -14L-5 -16Z"/>
+      <use xlink:href="#sv-sray" transform="rotate(45)"/><use xlink:href="#sv-sray" transform="rotate(90)"/><use xlink:href="#sv-sray" transform="rotate(135)"/>
+      <use xlink:href="#sv-sray" transform="rotate(180)"/><use xlink:href="#sv-sray" transform="rotate(225)"/><use xlink:href="#sv-sray" transform="rotate(270)"/><use xlink:href="#sv-sray" transform="rotate(315)"/>
+    </g>
+    <circle r="14.8" stroke="currentColor" stroke-width="1.4" fill="none"/>
+    <circle r="11.5" fill="currentColor"/><use xlink:href="#sv-cross" color="#fffcf4" transform="scale(.95)"/>
+  </g>
+  <g id="sv-moon">
+    <path d="M7.5 -26A26.6 26.6 0 1 0 26 9.5C12.3 17.4 -4.5 8.6 -5.2 -6C-5.8 -16.8 1.1 -23.4 7.5 -26Z" fill="currentColor"/>
+    <path d="M-2 -19C-20 -7 -12 20 9 21C-14 25 -25 -5 -2 -19" fill="#a492e5" opacity=".63"/>
+    <use xlink:href="#sv-cross" transform="translate(12 -8) scale(1.05)" color="inherit"/>
+    <use xlink:href="#sv-cross" transform="translate(24 -20) scale(.43)" color="inherit"/>
+    <circle cx="23" cy="0" r="1.8" fill="currentColor"/>
+  </g>
+  <g id="sv-fan">
+    <ellipse cx="93" cy="26" rx="162" ry="118" fill="url(#sv-bed)" opacity=".8"/>
+    <path d="M0 0L223 -122L243 258Z" fill="url(#sv-bloom)" opacity=".65"/>
+    <path d="M0 0L209 -61L289 202Z" fill="url(#sv-bloom)" opacity=".48"/>
+    <path d="M0 0L260 36L274 127Z" fill="url(#sv-bloom)" opacity=".42"/>
+    <g fill="none" stroke="url(#sv-fiber)">
+      <path d="M0 0L240 -88M0 0L228 200" stroke-width="1.15" opacity=".75"/>
+      <path d="M0 0L260 -41M0 0L215 71M0 0L224 162" opacity=".5" stroke-width="1.3"/>
+      <path d="M0 0Q63 7 125 64T260 117" stroke-width="1.7"/>
+      <path d="M0 0Q75 53 131 25T276 -23" stroke-width="1.1"/>
+    </g>
+    <g color="#f0ddff">
+      <use xlink:href="#sv-cross" transform="translate(42 -15) scale(.42)"/>
+      <use xlink:href="#sv-light" transform="translate(64 20) scale(.89)"/>
+      <use xlink:href="#sv-cross" transform="translate(87 -26) scale(.64)"/>
+      <use xlink:href="#sv-cross" transform="translate(108 88) scale(.46)"/>
+      <use xlink:href="#sv-cross" transform="translate(80 51) scale(.3)"/>
+      <use xlink:href="#sv-cross" transform="translate(53 59) scale(.38)"/>
+    </g>
+    <g fill="#e9dbff"><circle cx="34" cy="25" r="1.25"/><circle cx="56" cy="-2" r="1.6"/><circle cx="105" cy="30" r="1.25"/><circle cx="73" cy="-54" r="1.25"/><circle cx="48" cy="-23" r=".92"/><circle cx="65" cy="46" r="1.2"/><circle cx="101" cy="5" r="1.3"/></g>
+  </g>
+  <linearGradient id="sv-facetsky" x1="0" x2="1" y1=".1" y2=".47">
+    <stop stop-color="#ab86d3" stop-opacity=".8"/><stop offset=".23" stop-color="#382951"/>
+    <stop offset=".55" stop-color="#242041"/><stop offset=".82" stop-color="#30264f"/><stop offset="1" stop-color="#745898"/>
+  </linearGradient>
+  <linearGradient id="sv-ambrosia" x1=".5" x2=".49" y1="0" y2="1">
+    <stop stop-color="#f2bc72"/><stop offset=".047" stop-color="#ac5e36"/><stop offset=".32" stop-color="#6b3549"/>
+    <stop offset=".68" stop-color="#874245"/><stop offset=".89" stop-color="#f29e54"/><stop offset="1" stop-color="#ffd488"/>
+  </linearGradient>
+  <linearGradient id="sv-amethyst" x1=".49" x2=".5" y1="0" y2="1">
+    <stop stop-color="#e0c3ff"/><stop offset=".07" stop-color="#8771d8"/><stop offset=".27" stop-color="#523887"/>
+    <stop offset=".62" stop-color="#60419d"/><stop offset=".91" stop-color="#a98bf1"/><stop offset="1" stop-color="#dee3ff"/>
+  </linearGradient>
+  <linearGradient id="sv-silica" x1="0" x2="1" y1=".33" y2=".66">
+    <stop stop-color="#f3edff" stop-opacity=".5"/><stop offset=".14" stop-color="#fcfafb" stop-opacity=".25"/>
+    <stop offset=".3" stop-color="#382061" stop-opacity=".22"/><stop offset=".72" stop-color="#130c2e" stop-opacity=".18"/>
+    <stop offset=".87" stop-color="#6d3782" stop-opacity=".08"/><stop offset="1" stop-color="#ffebfb" stop-opacity=".32"/>
+  </linearGradient>
+  <radialGradient id="sv-jet">
+    <stop stop-color="#161229" stop-opacity=".45"/><stop offset=".6" stop-color="#181031" stop-opacity=".34"/>
+    <stop offset="1" stop-color="#241638" stop-opacity="0"/>
+  </radialGradient>
+  <path id="sv-gem-shape" d="M0 40L93 78L121 124V233L91 264L0 315L-91 264L-121 233V124L-93 78Z"/>
+  <clipPath id="sv-gem-cut"><use xlink:href="#sv-gem-shape"/></clipPath>
+  <g id="sv-jewelbase">
+    <g fill="none" stroke="currentColor">
+      <path d="M-126 77L0 33L126 77M-84 275L0 329L84 275" opacity=".5" stroke-width="1.25"/>
+      <path d="M-131 70V147M131 70V147M0 6V352" stroke-width="1.1" opacity=".7"/>
+      <path d="M-137 133V206M137 133V206" opacity=".6" stroke-dasharray="1 6" stroke-width="2.5"/>
+      <path d="M-123 240L-40 300M123 240L40 300" stroke-width="1.4" opacity=".7"/>
+    </g>
+    <use xlink:href="#sv-cross" transform="translate(-131 145) scale(.74)"/>
+    <use xlink:href="#sv-cross" transform="translate(131 145) scale(.74)"/>
+    <use xlink:href="#sv-cross" transform="translate(0 342) scale(.64)"/>
+    <circle cx="-131" cy="71" r="3" fill="currentColor"/><circle cx="131" cy="71" r="3" fill="currentColor"/>
+    <use xlink:href="#sv-gem-shape" fill="url(#sv-facetsky)"/>
+  </g>
+  <g id="sv-gem-light">
+    <use xlink:href="#sv-gem-shape" fill="url(#sv-silica)" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"/>
+    <ellipse cx="0" cy="177" rx="118" ry="138" fill="url(#sv-jet)"/>
+    <g fill="currentColor">
+      <path d="M-93 78L-121 124L-98 134L-78 93Z M0 40L93 78L78 93Z" opacity=".41"/>
+      <path d="M-121 124L-98 134L-121 233Z M121 124L98 134L121 233Z" opacity=".18"/>
+      <path d="M-121 233L-98 231L-91 264Z M121 233L98 231L91 264Z" opacity=".51"/>
+      <path d="M-91 264L-98 231L-79 248Z M91 264L98 231L79 248Z" opacity=".37"/>
+      <path d="M-79 248L-91 264L0 315Z M79 248L91 264L0 315Z" opacity=".14"/>
+      <path d="M-79 248L0 281L0 315Z M79 248L91 264L0 315Z" opacity=".38"/>
+      <path d="M0 281L0 315L79 248Z" opacity=".67"/>
+      <path d="M-121 190L-98 134L-98 165L-121 233Z M121 152L98 198L98 216L121 183Z" opacity=".36"/>
+      <path d="M-78 93L0 40L0 58Z M93 78L121 124L98 134Z" opacity=".22"/>
+      <path d="M-121 124L-98 134L-107 139Z M-79 248L-69 259L-49 272Z M121 233L98 231L111 226Z" fill="#fffbff"/>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="1.06" opacity=".68">
+      <path d="M0 58L78 93L98 134V231L79 248L0 281L-79 248L-98 231V134L-78 93Z"/>
+      <path d="M-93 78L-78 93M-121 124L-98 134M-121 233L-98 231M-91 264L-79 248L0 315V281M93 78L78 93M121 124L98 134M121 233L98 231M91 264L79 248L0 315"/>
+    </g>
+    <path d="M-19 57L-36 49L-15 35L0 19L15 35L36 49L19 57L0 83Z" stroke="currentColor" stroke-width="1.6" fill="#28203c"/>
+    <path d="M-80 68Q-48 54 -38 33L-7 12L-17 33ZM80 68Q48 54 38 33L7 12L17 33Z" fill="currentColor" opacity=".9"/>
+    <path d="M-36 49L-16 29L0 9L16 29L36 49M-61 289L0 321L61 289" fill="none" stroke="currentColor" stroke-width="1.4"/>
+    <use xlink:href="#sv-cross" transform="translate(0 313) scale(1.02)"/>
+    <g fill="currentColor" opacity=".85">
+      <circle cx="-71" cy="181" r="2.2"/><circle cx="69" cy="201" r="1.6"/><circle cx="80" cy="145" r="2"/>
+      <circle cx="-70" cy="211" r="1.5"/><circle cx="30" cy="254" r="2.3"/><circle cx="-30" cy="242" r="1.4"/>
+      <circle cx="58" cy="124" r="1.25"/><circle cx="-58" cy="127" r="1.1"/><circle cx="7" cy="259" r="2"/>
+      <circle cx="84" cy="182" r="1.4"/><circle cx="-80" cy="167" r="1.4"/>
+    </g>
+    <use xlink:href="#sv-cross" transform="translate(-84 153) scale(.52)"/>
+    <use xlink:href="#sv-cross" transform="translate(82 193) scale(.62)"/>
+    <use xlink:href="#sv-cross" transform="translate(-16 256) scale(.52)"/>
+  </g>
+</defs>
+<g transform="translate(0 40) scale(1)" color="white">
+          <ellipse cx="300" cy="184" rx="324" ry="201" fill="url(#sv-bed)"/>
+          <g transform="translate(154 0)" color="#ffdfa3">
+            <use xlink:href="#sv-jewelbase"/>
+
+            <use xlink:href="#sv-gem-light"/>
+            <use xlink:href="#sv-sun" transform="translate(0 50) scale(.71)"/>
+
+
+          </g>
+          <g transform="translate(446 0)" color="#dfd5ff">
+            <use xlink:href="#sv-jewelbase"/>
+
+            <use xlink:href="#sv-gem-light"/>
+            <use xlink:href="#sv-moon" transform="translate(0 50) scale(.65)"/>
+
+
+          </g>
+          <path d="M285 71Q300 86 315 71M285 71Q300 57 315 71" fill="none" stroke="url(#sv-transition)" stroke-width="1.4"/>
+          <use xlink:href="#sv-cross" transform="translate(300 71) scale(.92)" color="#f0ddff"/>
+          <g class="sv-motes">
+            <use xlink:href="#sv-light" transform="translate(33 125) scale(1.45)"/>
+            <use xlink:href="#sv-light" transform="translate(245 263) scale(.71)"/>
+            <use xlink:href="#sv-light" transform="translate(539 78) scale(.97)"/>
+            <use xlink:href="#sv-light" transform="translate(348 231) scale(.54)"/>
+            <use xlink:href="#sv-light" transform="translate(568 230) scale(.81)"/>
+          </g>
+        </g></svg>

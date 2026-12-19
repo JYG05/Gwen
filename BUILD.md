@@ -6,7 +6,7 @@
 
 - Windows x64 和 PowerShell 7.4 或更高版本（`pwsh`）。
 - MSYS2 的 UCRT64 工具链、zlib 和 SQLite 头文件。Gwen 运行时通过 Windows 自带的 `winsqlite3.dll` 查询本地数据。
-- 仅运行 `-Tests` 时需要 Python 3，使用标准库即可。
+- 运行 `-Tests` 时需要 Python 3，使用标准库即可。
 
 在 MSYS2 UCRT64 终端中安装依赖。
 
@@ -25,9 +25,11 @@ $env:Path = "C:\msys64\ucrt64\bin;$env:Path"
 
 生成的程序位于 `dist/WhiteDragon.exe`。构建脚本不会安装它，也不会替换正在运行的 Gwen。
 
-首次构建会从本仓库的 [v0.1.3.6 发布页](https://github.com/JYG05/Gwen/releases/tag/v0.1.3.6)下载 Windows 版 ZIP。脚本校验 ZIP 和包内程序的 SHA-256，仅读取角色动画、法器、光幕和图标等运行资源。下载的程序不会执行。资源通过单独校验后缓存在 `check/`，后续构建可直接复用。独立原画与美术工程未包含在仓库中。
+默认构建直接使用仓库中的 [模型与动画](./art/model/) 和 [运行资源](./art/runtime/)，无需下载发布包，也无需安装 Node.js。要修改原画、动作或光幕，请参阅[美术工程指南](./art/README.md)。
 
-如果已有原版 ZIP，可直接指定本地路径离线构建。请保留压缩包原样，重新打包会导致校验失败。
+### 可选的发布版资源对照
+
+如果想对照 v0.1.3.6 的原始资源，可以指定该版 Windows ZIP。脚本会核对压缩包和程序的 SHA-256，仅读取其中的素材。这个选项会跳过工作区里修改过的贴图和动画。检验自己修改的美术效果时，请使用默认构建命令。
 
 ```powershell
 ./build.ps1 -ResourceZip "$HOME\Downloads\Gwen-v0.1.3.6-windows-x64.zip"
@@ -53,6 +55,7 @@ $env:Path = "C:\msys64\ucrt64\bin;$env:Path"
 | 法器唤出、旋转与光幕 | [stellar.h](./src/pet/stellar.h) · [halo.h](./src/halo.h) |
 | 右键菜单和 Codex 任务入口 | [context-menu.h](./src/pet/context-menu.h) · [codex-menu.h](./src/pet/codex-menu.h) |
 | 本地任务同步与未读状态 | [reader.h](./src/reader.h) · [receipts.h](./src/receipts.h) · [task-events.h](./src/task-events.h) |
+| 模型、动画和光幕 | [美术工程](./art/README.md) · [重建脚本](./art/rebuild.ps1) |
 | 构建和资源校验 | [build.ps1](./build.ps1) · [prepare-resources.ps1](./tools/prepare-resources.ps1) |
 | 动作自检和模拟数据 | [selftest.h](./src/pet/selftest.h) · [fixtures.py](./tools/fixtures.py) |
 

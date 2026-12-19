@@ -1,0 +1,11 @@
+{
+  "name": "gwen-art",
+  "version": "0.1.3-6",
+  "private": true,
+  "description": "Optional SVG exporters for the Gwen desktop companion",
+  "engines": { "node": ">=22.12" },
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "sharp": "0.35.5"
+  }
+}
